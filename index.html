@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zümra Tekstil – Özel Terzilik & Dikiş Atölyesi</title>
+    <meta name="description"
+        content="Zümra Tekstil – Ölçüye özel terzilik, kıyafet tamiri, gelinlik & özel tasarım dikim hizmetleri. Kaliteli işçilik, güler yüzlü hizmet." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="#hero" class="logo">
+                <span class="logo-icon">
+                    <!-- Needle & thread SVG -->
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <ellipse cx="16" cy="16" rx="15" ry="15" fill="#C8A96E" opacity="0.15" />
+                        <path d="M10 22 Q16 8 22 10" stroke="#C8A96E" stroke-width="2.2" stroke-linecap="round"
+                            fill="none" />
+                        <circle cx="22" cy="9.5" r="2.2" stroke="#C8A96E" stroke-width="1.8" fill="none" />
+                        <path d="M21 11 L12 24" stroke="#8B5E3C" stroke-width="1.4" stroke-linecap="round" fill="none"
+                            stroke-dasharray="2 3" />
+                    </svg>
+                </span>
+                <span>Zümra <strong>Tekstil</strong></span>
+            </a>
+            <button class="burger" id="burger" aria-label="Menü">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero">Ana Sayfa</a></li>
+                <li><a href="#services">Hizmetler</a></li>
+                <li><a href="#about">Hakkımızda</a></li>
+                <li><a href="#contact" class="nav-cta">İletişim</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-eyebrow reveal">✦ El emeği, göz nuru</p>
+            <h1 class="hero-title reveal">
+                Zümra <span class="gold">Tekstil</span>
+                <br />
+                <em>Özel Terzilik Atölyesi</em>
+            </h1>
+            <p class="hero-desc reveal">
+                Ölçüye özel dikimden kıyafet tamirlerine, özel tasarımdan butik çalışmalara —
+                her iğne dikişte <strong>kalite ve özen</strong>.
+            </p>
+            <div class="hero-actions reveal">
+                <a href="#services" class="btn btn-primary">Hizmetlerimizi Görün</a>
+                <a href="#contact" class="btn btn-outline">Randevu Al</a>
+            </div>
+        </div>
+        <div class="hero-illustration reveal">
+            <!-- Tailor SVG Illustration -->
+            <svg class="tailor-svg" viewBox="0 0 420 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Dress form / mannequin -->
+                <ellipse cx="210" cy="90" rx="48" ry="28" fill="#F0E6D3" stroke="#C8A96E" stroke-width="2" />
+                <path d="M162 90 Q150 160 155 240 Q160 300 210 310 Q260 300 265 240 Q270 160 258 90" fill="#F0E6D3"
+                    stroke="#C8A96E" stroke-width="2" />
+                <rect x="195" y="308" width="30" height="80" rx="4" fill="#C8A96E" opacity="0.4" />
+                <rect x="170" y="385" width="80" height="12" rx="6" fill="#C8A96E" opacity="0.5" />
+                <!-- Dress on mannequin -->
+                <path d="M175 120 Q168 180 170 240 Q175 295 210 302 Q245 295 250 240 Q252 180 245 120 Z" fill="#B56E8A"
+                    opacity="0.75" />
+                <!-- Collar/neckline detail -->
+                <path d="M190 120 Q210 140 230 120" stroke="white" stroke-width="1.5" fill="none" opacity="0.6" />
+                <!-- Waist seam -->
+                <path d="M170 200 Q210 193 250 200" stroke="white" stroke-width="1" fill="none" opacity="0.5"
+                    stroke-dasharray="4 3" />
+                <!-- Flowy skirt part -->
+                <path d="M170 240 Q145 300 155 360 Q185 390 210 392 Q235 390 265 360 Q275 300 250 240" fill="#9E4F70"
+                    opacity="0.6" />
+                <!-- Needle floating -->
+                <g transform="translate(290 140) rotate(-35)">
+                    <rect x="0" y="0" width="4" height="60" rx="2" fill="#C8A96E" />
+                    <ellipse cx="2" cy="62" rx="2" ry="4" fill="#8B5E3C" />
+                    <circle cx="2" cy="5" r="3" fill="none" stroke="#8B5E3C" stroke-width="1.5" />
+                </g>
+                <!-- Thread from needle -->
+                <path d="M294 148 Q340 200 310 280 Q290 340 260 360" stroke="#C8A96E" stroke-width="1.5" fill="none"
+                    stroke-dasharray="5 4" opacity="0.7" />
+                <!-- Scissors -->
+                <g transform="translate(80 280)">
+                    <ellipse cx="12" cy="8" rx="10" ry="6" fill="none" stroke="#8B5E3C" stroke-width="2"
+                        transform="rotate(-20 12 8)" />
+                    <ellipse cx="30" cy="8" rx="10" ry="6" fill="none" stroke="#8B5E3C" stroke-width="2"
+                        transform="rotate(20 30 8)" />
+                    <line x1="18" y1="10" x2="44" y2="50" stroke="#8B5E3C" stroke-width="2.5" stroke-linecap="round" />
+                    <line x1="24" y1="10" x2="38" y2="50" stroke="#8B5E3C" stroke-width="2.5" stroke-linecap="round" />
+                </g>
+                <!-- Tape measure -->
+                <path d="M60 370 Q120 355 180 365 Q240 375 300 358 Q350 345 390 360" stroke="#C8A96E" stroke-width="3"
+                    fill="none" stroke-linecap="round" />
+                <rect x="55" y="360" width="26" height="18" rx="5" fill="#C8A96E" opacity="0.6" />
+                <!-- Small stars / sparkles -->
+                <text x="330" y="220" font-size="16" fill="#C8A96E" opacity="0.6">✦</text>
+                <text x="100" y="170" font-size="12" fill="#B56E8A" opacity="0.5">✦</text>
+                <text x="350" y="330" font-size="10" fill="#8B5E3C" opacity="0.5">✦</text>
+            </svg>
+        </div>
+        <a href="#services" class="scroll-indicator">
+            <span>Aşağı Kaydır</span>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path d="M10 4v12M4 10l6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round" />
+            </svg>
+        </a>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-tag">Neler Yapyoruz?</p>
+                <h2>Hizmetlerimiz</h2>
+                <p class="section-sub">Bir hizmet seçerek formumuzu doldurabilir, hızlıca randevu alabilirsiniz.</p>
+            </div>
+            <div class="services-grid">
+
+                <div class="service-card reveal" data-service="Ölçüye Özel Elbise Dikimi">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="30" cy="30" r="28" fill="#F9F3EC" />
+                            <path d="M20 18 Q30 26 40 18 L44 28 Q36 33 30 33 Q24 33 16 28 Z" fill="#C8A96E"
+                                opacity="0.8" />
+                            <path d="M16 28 Q14 40 16 50 L44 50 Q46 40 44 28" fill="#B56E8A" opacity="0.7" />
+                            <path d="M16 28 Q10 30 8 36 L16 38 Z" fill="#C8A96E" opacity="0.6" />
+                            <path d="M44 28 Q50 30 52 36 L44 38 Z" fill="#C8A96E" opacity="0.6" />
+                        </svg>
+                    </div>
+                    <h3>Ölçüye Özel Elbise Dikimi</h3>
+                    <p>Vücudunuza tam oturan, size özel tasarlanmış kıyafetler. Günlük, özel gün ve abiye modelleri.</p>
+                    <span class="card-select-badge">Seç ›</span>
+                </div>
+
+
+                <div class="service-card reveal" data-service="Kıyafet Tadilat & Tamir">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="30" cy="30" r="28" fill="#F9F3EC" />
+                            <!-- Scissors -->
+                            <g transform="translate(14 16)">
+                                <circle cx="8" cy="8" r="5" fill="none" stroke="#8B5E3C" stroke-width="2" />
+                                <circle cx="24" cy="8" r="5" fill="none" stroke="#8B5E3C" stroke-width="2" />
+                                <line x1="12" y1="11" x2="30" y2="32" stroke="#8B5E3C" stroke-width="2.5"
+                                    stroke-linecap="round" />
+                                <line x1="20" y1="11" x2="16" y2="32" stroke="#8B5E3C" stroke-width="2.5"
+                                    stroke-linecap="round" />
+                            </g>
+                        </svg>
+                    </div>
+                    <h3>Kıyafet Tadilat & Tamir</h3>
+                    <p>Sevdiğiniz kıyafetleri yeniliyoruz. Daralma, genişletme, fermuar değişimi, yırtık onarımı ve daha
+                        fazlası.</p>
+                    <span class="card-select-badge">Seç ›</span>
+                </div>
+
+                <div class="service-card reveal" data-service="Perde & Ev Tekstili Dikimi">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="30" cy="30" r="28" fill="#F9F3EC" />
+                            <rect x="12" y="14" width="36" height="4" rx="2" fill="#C8A96E" />
+                            <path d="M14 18 Q18 34 14 50 L26 50 Q22 34 26 18 Z" fill="#B56E8A" opacity="0.6" />
+                            <path d="M34 18 Q38 34 34 50 L46 50 Q42 34 46 18 Z" fill="#B56E8A" opacity="0.6" />
+                            <circle cx="15" cy="14" r="3" fill="#8B5E3C" />
+                            <circle cx="30" cy="14" r="3" fill="#8B5E3C" />
+                            <circle cx="45" cy="14" r="3" fill="#8B5E3C" />
+                        </svg>
+                    </div>
+                    <h3>Perde & Ev Tekstili Dikimi</h3>
+                    <p>Evinize özel perde, kırlent kılıfı, masa örtüsü ve dekoratif tekstil ürünleri dikimi.</p>
+                    <span class="card-select-badge">Seç ›</span>
+                </div>
+
+                <div class="service-card reveal" data-service="Okul & İş Üniforma Dikimi">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="30" cy="30" r="28" fill="#F9F3EC" />
+                            <rect x="18" y="20" width="24" height="28" rx="3" fill="#3D7A8A" opacity="0.7" />
+                            <path d="M18 20 Q24 26 30 20 Q36 26 42 20" fill="#2A5E6D" opacity="0.7" />
+                            <rect x="25" y="30" width="10" height="12" rx="1" fill="white" opacity="0.4" />
+                            <circle cx="30" cy="36" r="2" fill="white" opacity="0.6" />
+                        </svg>
+                    </div>
+                    <h3>Okul & İş Üniforma Dikimi</h3>
+                    <p>Kurumsal kimliğinize uygun, toplu ya da bireysel üniforma ve iş kıyafeti dikimi.</p>
+                    <span class="card-select-badge">Seç ›</span>
+                </div>
+
+                <div class="service-card reveal" data-service="Çocuk Kıyafeti Dikimi">
+                    <div class="card-icon">
+                        <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="30" cy="30" r="28" fill="#F9F3EC" />
+                            <path d="M22 22 Q26 18 30 22 Q34 18 38 22 L40 30 Q35 34 30 34 Q25 34 20 30 Z" fill="#C8A96E"
+                                opacity="0.8" />
+                            <path d="M20 30 Q18 40 20 48 L40 48 Q42 40 40 30" fill="#E8A0C0" opacity="0.7" />
+                            <text x="27" y="44" font-size="9" fill="white">★</text>
+                        </svg>
+                    </div>
+                    <h3>Çocuk Kıyafeti Dikimi</h3>
+                    <p>Miniklere özel kostüm, günlük kıyafet ve özel gün elbiseleri. Sağlıklı kumaşlar, minik bedenler.
+                    </p>
+                    <span class="card-select-badge">Seç ›</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about">
+        <div class="container about-inner">
+            <div class="about-visual reveal">
+                <svg viewBox="0 0 340 380" fill="none" xmlns="http://www.w3.org/2000/svg" class="about-svg">
+                    <!-- Background card -->
+                    <rect x="20" y="20" width="300" height="340" rx="24" fill="#F9F3EC" />
+                    <!-- Thread spool -->
+                    <ellipse cx="170" cy="90" rx="50" ry="20" fill="#C8A96E" opacity="0.3" />
+                    <rect x="120" y="70" width="100" height="80" rx="8" fill="#C8A96E" opacity="0.25" />
+                    <ellipse cx="170" cy="150" rx="50" ry="20" fill="#C8A96E" opacity="0.3" />
+                    <!-- Thread lines on spool -->
+                    <line x1="130" y1="80" x2="210" y2="140" stroke="#C8A96E" stroke-width="1.5" opacity="0.5" />
+                    <line x1="140" y1="76" x2="200" y2="144" stroke="#C8A96E" stroke-width="1.5" opacity="0.5" />
+                    <line x1="150" y1="72" x2="190" y2="148" stroke="#C8A96E" stroke-width="1" opacity="0.4" />
+                    <!-- Thimble -->
+                    <ellipse cx="90" cy="240" rx="22" ry="12" fill="#D4AF70" opacity="0.7" />
+                    <path d="M68 240 Q68 210 90 200 Q112 210 112 240" fill="#C8A96E" opacity="0.6" />
+                    <ellipse cx="90" cy="200" rx="22" ry="8" fill="#B8960A" opacity="0.5" />
+                    <!-- Dots on thimble -->
+                    <circle cx="80" cy="220" r="2" fill="white" opacity="0.6" />
+                    <circle cx="90" cy="215" r="2" fill="white" opacity="0.6" />
+                    <circle cx="100" cy="220" r="2" fill="white" opacity="0.6" />
+                    <!-- Fabric/cloth -->
+                    <path d="M140 200 Q200 185 260 200 Q270 240 260 280 Q200 295 140 280 Q130 240 140 200"
+                        fill="#B56E8A" opacity="0.35" />
+                    <!-- Stitch lines -->
+                    <path d="M155 230 Q200 220 245 230" stroke="white" stroke-width="1" stroke-dasharray="6 4"
+                        opacity="0.6" />
+                    <path d="M155 250 Q200 240 245 250" stroke="white" stroke-width="1" stroke-dasharray="6 4"
+                        opacity="0.6" />
+                    <!-- Pins -->
+                    <line x1="165" y1="195" x2="165" y2="230" stroke="#8B5E3C" stroke-width="1.5" />
+                    <circle cx="165" cy="193" r="3" fill="#C8A96E" />
+                    <line x1="230" y1="190" x2="230" y2="225" stroke="#8B5E3C" stroke-width="1.5" />
+                    <circle cx="230" cy="188" r="3" fill="#B56E8A" />
+                    <!-- Stats -->
+                    <rect x="40" y="300" width="80" height="44" rx="10" fill="white" opacity="0.8" />
+                    <text x="80" y="320" text-anchor="middle" font-family="Inter" font-size="20" font-weight="600"
+                        fill="#8B5E3C">10+</text>
+                    <text x="80" y="336" text-anchor="middle" font-family="Inter" font-size="9" fill="#9A8070">Yıl
+                        Deneyim</text>
+                    <rect x="135" y="300" width="80" height="44" rx="10" fill="white" opacity="0.8" />
+                    <text x="175" y="320" text-anchor="middle" font-family="Inter" font-size="20" font-weight="600"
+                        fill="#8B5E3C">500+</text>
+                    <text x="175" y="336" text-anchor="middle" font-family="Inter" font-size="9" fill="#9A8070">Mutlu
+                        Müşteri</text>
+                    <rect x="230" y="300" width="80" height="44" rx="10" fill="white" opacity="0.8" />
+                    <text x="270" y="320" text-anchor="middle" font-family="Inter" font-size="20" font-weight="600"
+                        fill="#8B5E3C">%100</text>
+                    <text x="270" y="336" text-anchor="middle" font-family="Inter" font-size="9" fill="#9A8070">Müşteri
+                        Memnuniyeti</text>
+                </svg>
+            </div>
+            <div class="about-text reveal">
+                <p class="section-tag">Biz Kimiz?</p>
+                <h2>El işçiliğinde <span class="gold">10 yılı aşkın</span> deneyim</h2>
+                <p>
+                    Zümra Tekstil olarak iğne iplikle kurduğumuz dostluğu yıllara yaydık. Her dikişte müşterimizin
+                    hayalini
+                    gerçeğe dönüştürmeyi ilke edindik. Küçük bir atölyeden büyük bir özen.
+                </p>
+                <ul class="about-list">
+                    <li>
+                        <span class="check-icon">✔</span>
+                        Tamamen ölçüye özel, elle dikilen tasarımlar
+                    </li>
+                    <li>
+                        <span class="check-icon">✔</span>
+                        Kaliteli ve sertifikalı kumaş seçimi danışmanlığı
+                    </li>
+                    <li>
+                        <span class="check-icon">✔</span>
+                        Hızlı teslimat ve birebir ölçü garantisi
+                    </li>
+                    <li>
+                        <span class="check-icon">✔</span>
+                        Her bütçeye uygun seçenekler
+                    </li>
+                </ul>
+                <a href="#contact" class="btn btn-primary">Hemen Randevu Al</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT FORM ===== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-tag">Bize Ulaşın</p>
+                <h2>Randevu & İletişim</h2>
+                <p class="section-sub">Bir hizmet seçin, formu doldurun — mesajınız direkt WhatsApp'a iletilsin!</p>
+            </div>
+            <div class="contact-wrapper">
+                <!-- Contact Info -->
+                <div class="contact-info reveal">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path
+                                    d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 010-5 2.5 2.5 0 010 5z"
+                                    fill="currentColor" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Adres</h4>
+                            <p>Yakında eklenecek</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon green">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path
+                                    d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"
+                                    fill="currentColor" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>WhatsApp & Telefon</h4>
+                            <a href="tel:+905536642354">0553 664 23 54</a>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <path
+                                    d="M12 22C6.48 22 2 17.52 2 12S6.48 2 12 2s10 4.48 10 10-4.48 10-10 10zm1-10V7h-2v7h6v-2h-4z"
+                                    fill="currentColor" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>Çalışma Saatleri</h4>
+                            <p>Hft. içi 09:00 – 19:00<br />Cumartesi 10:00 – 17:00</p>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/905536642354" class="whatsapp-direct" target="_blank"
+                        rel="noopener noreferrer">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                        </svg>
+                        WhatsApp ile Yaz
+                    </a>
+                </div>
+
+                <!-- FORM -->
+                <form class="contact-form reveal" id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="selectedService">Seçilen Hizmet</label>
+                        <div class="select-wrapper">
+                            <select id="selectedService" name="service" required>
+                                <option value="">— Bir hizmet seçin —</option>
+                                <option value="Ölçüye Özel Elbise Dikimi">Ölçüye Özel Elbise Dikimi</option>
+
+                                <option value="Kıyafet Tadilat & Tamir">Kıyafet Tadilat & Tamir</option>
+                                <option value="Perde & Ev Tekstili Dikimi">Perde & Ev Tekstili Dikimi</option>
+                                <option value="Okul & İş Üniforma Dikimi">Okul & İş Üniforma Dikimi</option>
+                                <option value="Çocuk Kıyafeti Dikimi">Çocuk Kıyafeti Dikimi</option>
+                                <option value="Diğer / Genel Bilgi">Diğer / Genel Bilgi</option>
+                            </select>
+                            <svg class="select-arrow" viewBox="0 0 20 20" fill="none">
+                                <path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="1.8"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="userName">Adınız Soyadınız *</label>
+                            <input type="text" id="userName" name="name" placeholder="Örn: Ayşe Yılmaz" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="userPhone">Telefon Numaranız</label>
+                            <input type="tel" id="userPhone" name="phone" placeholder="05XX XXX XX XX" />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="userMessage">Mesajınız / Notunuz</label>
+                        <textarea id="userMessage" name="message" rows="4"
+                            placeholder="Lütfen isteğinizi, ölçülerinizi veya varsa ek bilgileri buraya yazın..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-whatsapp" id="waBtn">
+                        <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                        </svg>
+                        WhatsApp'a Gönder
+                    </button>
+                    <p class="form-note">* Form gönderildiğinde WhatsApp uygulaması açılacak ve mesajınız otomatik
+                        hazırlanacaktır.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="#hero" class="logo">
+                    <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+                        <ellipse cx="16" cy="16" rx="15" ry="15" fill="#C8A96E" opacity="0.15" />
+                        <path d="M10 22 Q16 8 22 10" stroke="#C8A96E" stroke-width="2.2" stroke-linecap="round"
+                            fill="none" />
+                        <circle cx="22" cy="9.5" r="2.2" stroke="#C8A96E" stroke-width="1.8" fill="none" />
+                        <path d="M21 11 L12 24" stroke="#8B5E3C" stroke-width="1.4" stroke-linecap="round" fill="none"
+                            stroke-dasharray="2 3" />
+                    </svg>
+                    <span>Zümra <strong>Tekstil</strong></span>
+                </a>
+                <p>El emeği & göz nuru ile<br />özel terzilik hizmetleri.</p>
+            </div>
+            <div class="footer-links">
+                <h5>Hızlı Linkler</h5>
+                <ul>
+                    <li><a href="#hero">Ana Sayfa</a></li>
+                    <li><a href="#services">Hizmetler</a></li>
+                    <li><a href="#about">Hakkımızda</a></li>
+                    <li><a href="#contact">İletişim</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h5>İletişim</h5>
+                <a href="tel:+905536642354" class="footer-phone">📞 0553 664 23 54</a>
+                <a href="https://wa.me/905536642354" target="_blank" rel="noopener noreferrer" class="footer-wa">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                        <path
+                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                    </svg>
+                    WhatsApp'tan Yaz
+                </a>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="footer-ig">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                        <path
+                            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                    </svg>
+                    Instagram
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Zümra Tekstil. Tüm haklar saklıdır. ✦ El emeği, göz nuru.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to top -->
+    <button class="scroll-top" id="scrollTop" aria-label="Yukarı çık">
+        <svg viewBox="0 0 20 20" fill="none">
+            <path d="M10 16V4M4 10l6-6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" />
+        </svg>
+    </button>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
